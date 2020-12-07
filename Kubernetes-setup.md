@@ -24,7 +24,7 @@ _e.g.,_ `docker tag src_client localhost:5000/src-client:test` (the VSCode Docke
 ### Deploy the images
 From the src directory, `kubectl -f k8s_conf` will execute ('apply') all the yaml files in the k8s_conf  directory. You can specify an individual file, too. 
 
-Run `kubectl get pods` to see the status of your running pods. You should see three with status RUNNING. Though they are happily running, they can only be accessed from inside the cluster.  
+Wait a minute or so and then run `kubectl get pods` to see the status of your running pods. You should see three with status RUNNING. Though they are happily running, they can only be accessed from inside the cluster.  
 
 ### Make client available for access
 `kubectl port-forward service/client 3000:3000` will make the PDP client available at `localhost:3000`  
