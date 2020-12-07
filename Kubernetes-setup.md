@@ -5,6 +5,7 @@ I've started a Kubernetes (k8s) setup in the 'k8sify' fork, with the config file
 
 <img src="https://external-preview.redd.it/Y-GMA0uVUmA3cF9BNK5TwGx4CFF72v_8slJ7ECXJb64.jpg?auto=webp&s=e60e59662407c51b799398f394a5087d2906712e" width="400" >
 
+Some light reading: https://kubernetes.io/docs/concepts/  
 FYI, The Kubernetes and Docker extensions for VSCode make all of this easier. 
 
 ### Create cluster
