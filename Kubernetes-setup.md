@@ -8,7 +8,7 @@ I've started a Kubernetes (k8s) setup in the 'k8sify' fork, with the config file
 FYI, The Kubernetes and Docker extensions for VSCode make all of this easier. 
 
 ### Create cluster
-Run the `kind_w_reg.sh` script to create a Kind cluster with a local Docker image registry/storage.
+Run the `kind_w_reg.sh` script to create a Kind cluster with a local Docker image registry/storage. [1]
 
 ### Tag your Docker images
 Add the following tags to the appropriate existing Docker images:
@@ -31,3 +31,7 @@ Wait a minute or so and then run `kubectl get pods` to see the status of your ru
 
 ### Troubleshooting
 I've surely missed a step or two along the way so be sure to let me know if you run into trouble.  
+
+
+### Notes
+[1] Registry setup: https://docs.docker.com/registry/deploying/
