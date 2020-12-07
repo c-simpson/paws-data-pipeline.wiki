@@ -16,7 +16,7 @@ Add the following tags to the appropriate existing Docker images:
 * `localhost:5000/src-client:latest`
 * `localhost:5000/src-server:latest`
 
-_e.g.,_ `docker tag src_client localhost:5000/src-client:test` (the VSCode Docker extension is your friend)
+_e.g.,_ `docker tag src_client localhost:5000/src-client:latest` (the VSCode Docker extension is your friend)
 
 ### Push each image to the local registry
 `docker push <tag>` _e.g.,_ `docker push localhost:5000/src-server:latest`  (Or use Docker extension)
