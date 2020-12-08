@@ -10,6 +10,7 @@ FYI, The Kubernetes and Docker extensions for VSCode make all of this easier.
 
 ### Create cluster
 Run the `kind_w_reg.sh` script to create a Kind cluster with a local Docker image registry/storage. [1]
+N.B: You will want to stop the registry container when running locally to prevent a conflict on port 5000 
 
 ### Tag your Docker images
 Add the following tags to the appropriate existing Docker images:
